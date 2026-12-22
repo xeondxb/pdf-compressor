@@ -1,0 +1,12 @@
+# your files stay on your computer
+input/
+output/
+*.pdf
+# local environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+# editor and tool folders
+.vscode/
+.idea/
